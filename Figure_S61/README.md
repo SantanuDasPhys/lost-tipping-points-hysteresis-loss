@@ -25,6 +25,8 @@ The simulation data files in `data_hys/` are **not included** in this repository
 
 To reproduce the figure, run Steps 1 and 2 in order. If any data file is missing, `analysis.ipynb` lists the missing files and does not produce or overwrite the figure.
 
+The simulation uses unseeded random streams, so each rerun generates new stochastic realizations. The resulting hysteresis curves may differ from those in the PDF included in this repository.
+
 ## Requirements
 
 - Python 3 with NumPy, SciPy and Matplotlib
