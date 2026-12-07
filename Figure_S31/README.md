@@ -61,7 +61,7 @@ Open `analysis.ipynb` in JupyterLab and run it:
 jupyter-lab
 ```
 
-For each case, this takes the first realization, computes the degradation and restoration-gap indices, and draws them on the hysteresis loop. The figure is saved as **`graph/computation_DIRGI.pdf`**.
+For each case, this takes the first realization, computes the degradation and restoration-gap indices, and draws them on the hysteresis loop. The figure is saved as **`graph/Figure_S31.pdf`**.
 
 ## Summary
 
