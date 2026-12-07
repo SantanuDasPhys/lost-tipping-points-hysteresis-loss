@@ -8,7 +8,7 @@ The study examines how demographic and environmental stochasticity, spatial hete
 
 Download and extract the repository or clone it. Keep the folder structure intact because the notebooks use paths relative to their working folders.
 
-The workflows use Python 3, NumPy, SciPy, Matplotlib, and JupyterLab. Install the Python packages in your environment.
+The local environment uses Python (3.12.3), NumPy (2.3.0), SciPy (1.15.3), Matplotlib (3.10.3), and JupyterLab (4.4.3). Install the Python packages in your environment.
 
 ```bash
 python3 -m pip install numpy scipy matplotlib jupyterlab
@@ -40,3 +40,7 @@ The combined layouts for Figures 4 and 5 are available as PDF and editable SVG f
 Raw simulation outputs are omitted for several workflows because of their size. Where processed results are included, the plotting notebooks can regenerate the component plots directly. See the linked READMEs for the full simulation and analysis steps, processor settings, and storage needs. For example, full reruns can generate about 9 GB of raw output for Figure S813 and about 35 GB for Figure S63.
 
 Use a fresh working copy for full reruns and follow the figure-specific instructions for existing outputs. Some scripts overwrite files, and some analysis notebooks append rows to existing index files.
+
+## License
+
+See [LICENSE](LICENSE) for the MIT license.
